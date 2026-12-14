@@ -62,5 +62,55 @@
     "allCategories": "All",
     "categories": "Categories",
     "updated": "Updated {date}"
+  },
+  "recommend": {
+    "navLabel": "Recommendations",
+    "title": "Write a recommendation",
+    "subtitle": "We worked together? A few honest lines about what that was like would mean a lot. Nothing appears on the site until Mostafa approves it.",
+    "name": "Your name",
+    "role": "Your role",
+    "company": "Company",
+    "linkedin": "LinkedIn profile (optional)",
+    "linkedinHint": "A profile link lets readers see who wrote this, which makes it count for much more.",
+    "relationship": "How did we work together?",
+    "relationships": {
+      "client": "I was the client",
+      "manager": "I managed him",
+      "colleague": "We worked at the same company",
+      "teammate": "We were on the same team",
+      "other": "Something else"
+    },
+    "body": "Your recommendation",
+    "bodyPlaceholder": "What did he work on, what was he like to work with, what stood out?",
+    "optional": "optional",
+    "submit": "Send",
+    "sending": "Sending…",
+    "thanksTitle": "Thank you.",
+    "thanksBody": "It reached Mostafa. He will read it and put it on the site once he approves it.",
+    "alsoLinkedIn": "If you have a minute, the same words as a LinkedIn recommendation carry further:",
+    "alsoLinkedInCta": "Recommend on LinkedIn",
+    "errors": {
+      "invalid_name": "Please enter your name (2–80 characters).",
+      "invalid_body": "Please write at least 40 characters (and at most 1200).",
+      "invalid_linkedin": "That doesn't look like a LinkedIn profile link. Leave it empty if you prefer.",
+      "captcha_failed": "Please complete the verification and try again.",
+      "rate_limited": "That's a few in a row — try again in an hour.",
+      "testimonials_not_configured": "The form isn't available right now.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "testimonials": {
+    "eyebrow": "References",
+    "title": "What people I worked with say",
+    "sub": "Written by colleagues and clients themselves. Worked with me? Add yours.",
+    "cta": "Write a recommendation",
+    "empty": "",
+    "relationships": {
+      "client": "Client",
+      "manager": "Manager",
+      "colleague": "Colleague",
+      "teammate": "Teammate",
+      "other": "Worked together"
+    }
   }
 }

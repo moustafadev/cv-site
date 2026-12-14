@@ -4,6 +4,7 @@ import {notFound} from "next/navigation";
 import {setRequestLocale} from "next-intl/server";
 import {ExperienceAccordion} from "@/components/cv/ExperienceAccordion";
 import {Reveal} from "@/components/cv/Reveal";
+import {Testimonials} from "@/components/cv/Testimonials";
 import {
   AppleIcon,
   ArrowUpRightIcon,
@@ -414,6 +415,9 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
           ))}
         </div>
       </section>
+
+      {/* ---------- What people I worked with say (renders nothing until one is approved) ---------- */}
+      <Testimonials locale={locale} />
 
       {/* ---------- FAQ (answer-first; same data as the FAQPage JSON-LD above) ---------- */}
       <section id="faq" className="container-page scroll-mt-24 py-16 md:py-24">

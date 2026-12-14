@@ -27,6 +27,13 @@ import {absoluteUrl, buildPageMetadata, faqJsonLd, personId, personJsonLd, siteO
 import {cvData} from "@/lib/cv-data";
 import {EMAIL, GITHUB_URL as GITHUB, JOB_TITLE, LINKEDIN_URL as LINKEDIN, ONE_LINER, PERSON_NAME, PERSON_NAME_RU, PHONE, PHONE_ALT} from "@/lib/site";
 
+/**
+ * Rendered per request: the recommendations section reads D1, and a prerendered page that reaches for
+ * the database at runtime fails with "Page changed from static to dynamic". This page was dynamic for
+ * most of the project's life anyway — it only became static when siteOrigin() stopped reading headers.
+ */
+export const dynamic = "force-dynamic";
+
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
   const {locale} = await params;
   if (!isLocale(locale)) return {};

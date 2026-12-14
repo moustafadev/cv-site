@@ -10,9 +10,12 @@ export const PHONE = "+20 109 493 0203";
 /** Russian number, kept for clients and recruiters in the CIS. */
 export const PHONE_ALT = "+7 927 049 2663";
 export const GITHUB_URL = "https://github.com/moustafadev";
+export const TELEGRAM_URL = "https://t.me/mostafaomardev";
+/** Chat link on the Egyptian number — wa.me wants digits only. */
+export const WHATSAPP_URL = `https://wa.me/${PHONE.replace(/\D/g, "")}`;
 export const LINKEDIN_URL = "https://www.linkedin.com/in/mostafa-omar-418622170";
 /** Only real, owned profiles. Add a URL here only once the profile exists. */
-export const SAME_AS = [GITHUB_URL, LINKEDIN_URL];
+export const SAME_AS = [GITHUB_URL, LINKEDIN_URL, TELEGRAM_URL];
 export const PROFILE_IMAGE = "/profile-mostafa.png";
 
 /**

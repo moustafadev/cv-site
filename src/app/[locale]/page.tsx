@@ -18,6 +18,8 @@ import {
   PinIcon,
   PlayStoreIcon,
   SparkleIcon,
+  TelegramIcon,
+  WhatsAppIcon,
   TargetIcon
 } from "@/components/cv/icons";
 import {JsonLd} from "@/components/JsonLd";
@@ -25,7 +27,19 @@ import {isLocale, type Locale} from "@/i18n/routing";
 import {BLOG_PATH} from "@/lib/blog-constants";
 import {absoluteUrl, buildPageMetadata, faqJsonLd, personId, personJsonLd, siteOrigin, websiteId, websiteJsonLd} from "@/lib/seo";
 import {cvData} from "@/lib/cv-data";
-import {EMAIL, GITHUB_URL as GITHUB, JOB_TITLE, LINKEDIN_URL as LINKEDIN, ONE_LINER, PERSON_NAME, PERSON_NAME_RU, PHONE, PHONE_ALT} from "@/lib/site";
+import {
+  EMAIL,
+  GITHUB_URL as GITHUB,
+  JOB_TITLE,
+  LINKEDIN_URL as LINKEDIN,
+  ONE_LINER,
+  PERSON_NAME,
+  PERSON_NAME_RU,
+  PHONE,
+  PHONE_ALT,
+  TELEGRAM_URL,
+  WHATSAPP_URL
+} from "@/lib/site";
 
 /**
  * Rendered per request: the recommendations section reads D1, and a prerendered page that reaches for
@@ -229,6 +243,12 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
               </a>
               <a href={LINKEDIN} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="cv-icon-btn">
                 <LinkedInIcon />
+              </a>
+              <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="cv-icon-btn">
+                <WhatsAppIcon />
+              </a>
+              <a href={TELEGRAM_URL} target="_blank" rel="noreferrer" aria-label="Telegram" className="cv-icon-btn">
+                <TelegramIcon />
               </a>
             </div>
           </div>
@@ -466,6 +486,24 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
                 {EMAIL}
               </a>
               <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 text-sm font-medium text-white transition hover:border-accent hover:text-accent"
+              >
+                <WhatsAppIcon className="h-4 w-4" />
+                WhatsApp
+              </a>
+              <a
+                href={TELEGRAM_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 text-sm font-medium text-white transition hover:border-accent hover:text-accent"
+              >
+                <TelegramIcon className="h-4 w-4" />
+                Telegram
+              </a>
+              <a
                 href={LINKEDIN}
                 target="_blank"
                 rel="noreferrer"
@@ -503,6 +541,9 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
             </a>
             <a href={LINKEDIN} target="_blank" rel="noreferrer" className="transition hover:text-accent">
               LinkedIn
+            </a>
+            <a href={TELEGRAM_URL} target="_blank" rel="noreferrer" className="transition hover:text-accent">
+              Telegram
             </a>
           </div>
         </div>

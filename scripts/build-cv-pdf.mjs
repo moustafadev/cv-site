@@ -95,7 +95,9 @@ function buildHtml(cv, site, L) {
 <p class="meta">${esc(L.where)} · <a href="mailto:${esc(site.EMAIL)}">${esc(site.EMAIL)}</a> · ${esc(phones)}</p>
 <p class="meta"><a href="${esc(site.CANONICAL_ORIGIN)}">${esc(site.CANONICAL_ORIGIN.replace("https://", ""))}</a>
  · <a href="${esc(site.GITHUB_URL)}">${esc(site.GITHUB_URL.replace("https://", ""))}</a>
- · <a href="${esc(site.LINKEDIN_URL)}">${esc(site.LINKEDIN_URL.replace("https://www.", ""))}</a></p>
+ · <a href="${esc(site.LINKEDIN_URL)}">${esc(site.LINKEDIN_URL.replace("https://www.", ""))}</a>
+ · <a href="${esc(site.TELEGRAM_URL)}">${esc(site.TELEGRAM_URL.replace("https://", ""))}</a>
+ · <a href="${esc(site.WHATSAPP_URL)}">WhatsApp</a></p>
 
 <h2>${esc(L.h.summary)}</h2>
 <p>${esc(cv.about)}</p>

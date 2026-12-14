@@ -4,7 +4,7 @@ import {BLOG_PATH, blogPostPath} from "@/lib/blog-constants";
 import {hasBlogStore} from "@/lib/blog-db";
 import {cvData} from "@/lib/cv-data";
 import {absoluteUrl, siteOrigin} from "@/lib/seo";
-import {EMAIL, GITHUB_URL, JOB_TITLE, KNOWS_ABOUT, LINKEDIN_URL, ONE_LINER, PERSON_NAME} from "@/lib/site";
+import {EMAIL, GITHUB_URL, TELEGRAM_URL, JOB_TITLE, KNOWS_ABOUT, LINKEDIN_URL, ONE_LINER, PERSON_NAME} from "@/lib/site";
 
 // Rebuilt per request from the same registries as the pages (site.ts, cv-data.ts, blog posts), so it can't drift.
 export const dynamic = "force-dynamic";
@@ -56,6 +56,7 @@ export async function GET() {
     "",
     `- [GitHub](${GITHUB_URL})`,
     `- [LinkedIn](${LINKEDIN_URL})`,
+    `- [Telegram](${TELEGRAM_URL})`,
     ""
   ];
 

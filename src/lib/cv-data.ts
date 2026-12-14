@@ -34,7 +34,7 @@ export function cvData(locale: Locale) {
         "BLE & medical devices",
         "WebRTC video calls",
         "Native Swift · Kotlin · Java",
-        "Cloudflare Workers + D1",
+        "Platform Channels · JNI",
         "Clean Architecture",
         "iOS & Android"
       ]
@@ -44,14 +44,14 @@ export function cvData(locale: Locale) {
         "BLE и медицинские устройства",
         "WebRTC видеозвонки",
         "Нативный Swift · Kotlin · Java",
-        "Cloudflare Workers + D1",
+        "Platform Channels · JNI",
         "Clean Architecture",
         "iOS и Android"
       ];
 
   const about = isEn
-    ? "Software engineer with 5 years building and maintaining 30+ mobile apps across fintech, healthcare, fitness and e-commerce — 10 of them live on the stores with over 200,000 downloads. Strongest where Flutter meets native: Swift, Kotlin and Java bridging, BLE device communication and WebRTC video. I rebuilt a native iOS and Android medical app as a single Flutter codebase in 8 months, and I design and ship the backends my own products run on: TypeScript on Cloudflare Workers with D1 (SQLite), REST APIs, session auth, in-app purchase verification and LLM integrations."
-    : "Инженер-программист с опытом 5 лет: создал и поддерживаю 30+ мобильных приложений в сферах финтеха, здравоохранения, фитнеса и e-commerce — 10 из них опубликованы в сторах и собрали более 200 000 загрузок. Сильнее всего там, где Flutter встречается с нативным кодом: мосты на Swift, Kotlin и Java, работа с BLE-устройствами и видеосвязь на WebRTC. Переписал нативное iOS- и Android-приложение для медицины в единую Flutter-кодовую базу за 8 месяцев. Кроме мобильной части проектирую и запускаю бэкенды собственных продуктов: TypeScript на Cloudflare Workers с D1 (SQLite), REST API, сессионная авторизация, проверка внутренних покупок и интеграции с LLM.";
+    ? "Software engineer with 5 years building and maintaining 30+ mobile apps across fintech, healthcare, fitness and e-commerce — 10 of them live on the stores with over 200,000 downloads. Strongest where Flutter meets native: Swift, Kotlin and Java bridging, BLE device communication and WebRTC video. I rebuilt a native iOS and Android medical app as a single Flutter codebase in 8 months, keeping every BLE, camera and sensor feature."
+    : "Инженер-программист с опытом 5 лет: создал и поддерживаю 30+ мобильных приложений в сферах финтеха, здравоохранения, фитнеса и e-commerce — 10 из них опубликованы в сторах и собрали более 200 000 загрузок. Сильнее всего там, где Flutter встречается с нативным кодом: мосты на Swift, Kotlin и Java, работа с BLE-устройствами и видеосвязь на WebRTC. Переписал нативное iOS- и Android-приложение для медицины в единую Flutter-кодовую базу за 8 месяцев, сохранив все функции BLE, камеры и датчиков.";
 
   const education = {
     degree: isEn ? "Bachelor of Software Engineering" : "Бакалавр по специальности «Программная инженерия»",
@@ -76,12 +76,6 @@ export function cvData(locale: Locale) {
     {
       name: isEn ? "Architecture & state" : "Архитектура и состояние",
       sub: "Clean Architecture, MVVM, Riverpod, Bloc, GetX"
-    },
-    {
-      name: isEn ? "Backend & web" : "Бэкенд и веб",
-      sub: isEn
-        ? "TypeScript, Node.js, Next.js, Cloudflare Workers, D1/SQLite, REST API design, session auth, LLM APIs"
-        : "TypeScript, Node.js, Next.js, Cloudflare Workers, D1/SQLite, проектирование REST API, сессионная авторизация, LLM API"
     },
     {
       name: isEn ? "App data" : "Данные в приложении",
@@ -208,8 +202,8 @@ export function cvData(locale: Locale) {
       appStoreUrl: "https://apps.apple.com/app/pauzo-budget-spend-tracker/id6822202133",
       playUrl: "https://play.google.com/store/apps/details?id=com.pauzo.app",
       desc: isEn
-        ? "My own product: a budgeting and spend tracker with an AI assistant. I built both the Flutter app and its backend — Cloudflare Workers with D1, device pairing, one-time purchase verification, entitlements, push, and an AI layer that falls back across Workers AI, Groq and Gemini."
-        : "Мой собственный продукт: учёт бюджета и расходов с AI-ассистентом. Сделал и Flutter-приложение, и бэкенд к нему — Cloudflare Workers с D1, связывание устройств, проверка разовой покупки, доступы, push и AI-слой с переключением между Workers AI, Groq и Gemini."
+        ? "My own product, built and published solo: a budgeting and spend tracker with an AI assistant, shared budgets between two phones, a one-time unlock and push notifications."
+        : "Мой собственный продукт, сделанный и опубликованный в одиночку: учёт бюджета и расходов с AI-ассистентом, общий бюджет на двух телефонах, разовая покупка и push-уведомления."
     },
     {
       name: "TicketGO.uz",
@@ -302,15 +296,6 @@ export function cvData(locale: Locale) {
       desc: isEn
         ? "Construction supply app where I resolved performance bottlenecks and critical bugs and refactored the state management."
         : "Приложение для снабжения стройки: устранил узкие места в производительности и критические баги, отрефакторил state management."
-    },
-    {
-      name: "mostafaomar.tech",
-      emoji: "⚙️",
-      siteUrl: "https://github.com/moustafadev/cv-site",
-      siteLabel: isEn ? "Source on GitHub" : "Исходники на GitHub",
-      desc: isEn
-        ? "This site, and the backend Pauzo runs on: Next.js on Cloudflare Workers with D1 — REST API routes, session auth, a blog with comments and likes, an admin dashboard and traffic analytics."
-        : "Этот сайт и бэкенд, на котором работает Pauzo: Next.js на Cloudflare Workers с D1 — REST API, сессионная авторизация, блог с комментариями и лайками, админ-панель и аналитика трафика."
     }
   ];
 

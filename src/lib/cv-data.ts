@@ -92,26 +92,30 @@ export function cvData(locale: Locale) {
   const experience = [
     {
       company: "Check Point Care",
-      role: isEn ? "Flutter Developer · Remote" : "Flutter-разработчик · Удалённо",
+      role: isEn
+        ? "Flutter Developer (full-time contract) · Remote"
+        : "Flutter-разработчик (контракт, полная занятость) · Удалённо",
       period: isEn ? "Feb 2025 - Present" : "Фев 2025 - по настоящее время",
       points: isEn
         ? [
             "Rebuilt a native iOS and Android medical app as one Flutter codebase in 8 months, keeping every BLE, camera and sensor feature.",
             "Built the BLE layer for the company's proprietary medical devices over platform channels, using native Swift, Java and JNI.",
-            "Shipped real-time chat and WebRTC video calls for hospitals and healthcare providers."
+            "Shipped real-time chat and WebRTC video calls for hospitals and healthcare providers.",
+            "The app serves over 150,000 users; it is distributed by the company to its clients rather than published on the public app stores."
           ]
         : [
             "Переписал нативное iOS- и Android-приложение для медицины в единую Flutter-кодовую базу за 8 месяцев, сохранив все функции BLE, камеры и датчиков.",
             "Разработал BLE-слой для собственных медицинских устройств компании через platform channels на нативных Swift, Java и JNI.",
-            "Выпустил real-time чат и видеозвонки на WebRTC для больниц и медицинских центров."
+            "Выпустил real-time чат и видеозвонки на WebRTC для больниц и медицинских центров.",
+            "Приложением пользуются более 150 000 человек; компания распространяет его среди своих клиентов напрямую, в публичных сторах его нет."
           ]
     },
     {
       company: "Jeleapps",
       role: isEn ? "Flutter Developer · Remote" : "Flutter-разработчик · Удалённо",
       period: isEn
-        ? "May 2022 - Present (part-time since Aug 2026)"
-        : "Май 2022 - по настоящее время (частичная занятость с авг 2026)",
+        ? "May 2022 - Dec 2026 (part-time from Aug 2026)"
+        : "Май 2022 - Дек 2026 (частичная занятость с авг 2026)",
       points: isEn
         ? [
             "Led development and maintenance of 30+ Flutter apps for fintech, fitness, logistics and lifestyle clients; 10 are live on the stores with over 200,000 total downloads.",
@@ -126,7 +130,7 @@ export function cvData(locale: Locale) {
     },
     {
       company: "TicketGO",
-      role: isEn ? "Flutter Developer (contract) · Remote" : "Flutter-разработчик (контракт) · Удалённо",
+      role: isEn ? "Flutter Developer (freelance) · Remote" : "Flutter-разработчик (фриланс) · Удалённо",
       period: isEn ? "Sep 2025 - Present" : "Сен 2025 - по настоящее время",
       points: isEn
         ? [
@@ -140,7 +144,7 @@ export function cvData(locale: Locale) {
     },
     {
       company: "TVELVI IT",
-      role: isEn ? "Flutter Developer (contract) · Remote" : "Flutter-разработчик (контракт) · Удалённо",
+      role: isEn ? "Flutter Developer (freelance) · Remote" : "Flutter-разработчик (фриланс) · Удалённо",
       period: isEn ? "Feb 2025 - Present" : "Фев 2025 - по настоящее время",
       points: isEn
         ? [
@@ -217,10 +221,10 @@ export function cvData(locale: Locale) {
     {
       name: "Check Point Care",
       emoji: "🏥",
-      badge: isEn ? "Private project" : "Приватный проект",
+      badge: isEn ? "Not on public stores" : "Нет в публичных сторах",
       desc: isEn
-        ? "Native iOS and Android medical app rebuilt as a single Flutter codebase in 8 months, keeping BLE communication with proprietary medical devices, camera, sensors, real-time chat and WebRTC video calls."
-        : "Нативное медицинское iOS- и Android-приложение, переписанное в единую Flutter-кодовую базу за 8 месяцев, с сохранением BLE-связи с собственными медицинскими устройствами, камеры, датчиков, чата и видеозвонков WebRTC."
+        ? "Native iOS and Android medical app rebuilt as a single Flutter codebase in 8 months, keeping BLE communication with proprietary medical devices, camera, sensors, real-time chat and WebRTC video calls. Over 150,000 users."
+        : "Нативное медицинское iOS- и Android-приложение, переписанное в единую Flutter-кодовую базу за 8 месяцев, с сохранением BLE-связи с собственными медицинскими устройствами, камеры, датчиков, чата и видеозвонков WebRTC. Более 150 000 пользователей."
     },
     {
       name: "Special Napoleon",
